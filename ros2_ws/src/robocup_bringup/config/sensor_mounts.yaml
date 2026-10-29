@@ -1,0 +1,21 @@
+sensor_tf_broadcaster:
+  ros__parameters:
+    # These are deliberately disabled until the physical offsets are measured.
+    publish_base_to_imu: false
+    publish_base_to_laser: false
+    publish_base_to_camera: false
+
+    base_frame: base_footprint
+
+    imu_frame: gyro_link
+    imu_xyz: [0.0, 0.0, 0.0]
+    imu_rpy: [0.0, 0.0, 0.0]
+
+    # Change laser_frame after checking the lidar driver frame_id.
+    laser_frame: laser
+    laser_xyz: [0.0, 0.0, 0.0]
+    laser_rpy: [0.0, 0.0, 0.0]
+
+    camera_frame: camera_link
+    camera_xyz: [0.0, 0.0, 0.0]
+    camera_rpy: [0.0, 0.0, 0.0]

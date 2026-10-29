@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source_roots": ["x5_http_console"],
+  "source_extensions": [".py", ".sh", ".md"],
+  "trees": ["x5_http_console/config", "ros2_ws/src/robocup_bringup"],
+  "tree_extensions": [".json", ".yaml", ".yml", ".txt", ".py", ".md", ".xml", ".cfg", ".lua", ".rviz"],
+  "tree_license_names": ["LICENSE"],
+  "files": [
+    "README.md",
+    "MIGRATION.json",
+    "backup_policy.json",
+    ".gitattributes",
+    "tools/prepare_backup.mjs",
+    "x5_http_console/index.html",
+    "x5_http_console/config/cartographer.lua",
+    "x5_http_console/x5-http-console.service",
+    "x5_http_console/x5-vision.service",
+    "x5_http_console/x5-voice-greeting.service",
+    "x5_http_console/vision_requirements.txt",
+    "x5_http_console/asr_requirements.txt",
+    "ros2_ws/src/robocup_bringup/resource/robocup_bringup"
+  ]
+}

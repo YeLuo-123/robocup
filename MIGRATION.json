@@ -1,0 +1,275 @@
+{
+  "migration_date": "2026-10-29",
+  "source_repository": "https://github.com/YeLuo-123/vitaboy-running-course-project",
+  "source_commit": "d443901314811508d7d4f3d24985f210d0fe6cf0",
+  "scope": "X5 RoboCup application source and configuration, separated from the Vitaboy coursework project",
+  "original_files": [
+    {
+      "path": "x5_http_console/README.md",
+      "sha256": "f5ad43652743013720532963206e0770e5dfa2ef87ed639c7bff4d06436f743d",
+      "bytes": 26210
+    },
+    {
+      "path": "x5_http_console/areas.py",
+      "sha256": "ba2f4ab26098244935d75146f903ae6e1d275b859fc89c3a630a9b6584bb51dc",
+      "bytes": 6029
+    },
+    {
+      "path": "x5_http_console/asr_requirements.txt",
+      "sha256": "baa1d8344b480b621f47c840bd6e3b109c3b1d327a0bb35d729eac4319e0e109",
+      "bytes": 27
+    },
+    {
+      "path": "x5_http_console/config/cartographer.lua",
+      "sha256": "e2a75d88ce5ad21bc94667a39a6cc26fcb2c674bdd51e2befc20125c818b635c",
+      "bytes": 2043
+    },
+    {
+      "path": "x5_http_console/config/exploration_acceptance.json",
+      "sha256": "6362a832f021f0623c6136447c22790fa18976d3efa40cd005124278b4ecfb6b",
+      "bytes": 906
+    },
+    {
+      "path": "x5_http_console/config/greeting_acceptance.json",
+      "sha256": "48d933b88cb444a260f9c62b9c47a194b3f35dc352ff33a3c6b00eb4dfa9536a",
+      "bytes": 788
+    },
+    {
+      "path": "x5_http_console/config/nav2_params.yaml",
+      "sha256": "4671686f78c95e5b926582729a3f65d135f9a68b8a7a2d6d8adc0f72e896e210",
+      "bytes": 8791
+    },
+    {
+      "path": "x5_http_console/config/vision_acceptance.json",
+      "sha256": "fd193436f749b84a40dd23bccbeed5224ba2aae9959a437f6fc7dc21f23fe209",
+      "bytes": 911
+    },
+    {
+      "path": "x5_http_console/config/vision_models.json",
+      "sha256": "a0699934204f92a9b712a6e5bfbb80b70893acd7e62a30fb343c7994edd789b8",
+      "bytes": 1117
+    },
+    {
+      "path": "x5_http_console/config/voice_navigation_acceptance.json",
+      "sha256": "54c4ceadf5cd8690c7c746577b9ef20f80cf7b3d2482bdd627fd76b46fb98103",
+      "bytes": 810
+    },
+    {
+      "path": "x5_http_console/core.py",
+      "sha256": "13a98925cb66966f42e3b318f1a2813cb93f7250a361343d548c569065514dd0",
+      "bytes": 4090
+    },
+    {
+      "path": "x5_http_console/exploration.py",
+      "sha256": "203de7c072d6f64a5dcf2e034dbe4025cef365b1bb2df89551236e82eed6b2e4",
+      "bytes": 7810
+    },
+    {
+      "path": "x5_http_console/fetch_greeting_model.py",
+      "sha256": "0c692e6cfd1b541a06f22d0d03f383cf1c5cf2d46ab414781aeaca094aad2ee8",
+      "bytes": 1323
+    },
+    {
+      "path": "x5_http_console/fetch_vision_models.py",
+      "sha256": "ac665f766800eed01a137a98e4cc8104dbbf2c98d9ec5ef062e09730390d9dbd",
+      "bytes": 1195
+    },
+    {
+      "path": "x5_http_console/greeting_rules.py",
+      "sha256": "2df454b8507b48645879f1ab887acb94aefcdc7205a5db2b344901893f416778",
+      "bytes": 1818
+    },
+    {
+      "path": "x5_http_console/index.html",
+      "sha256": "d587241c6d3933e677024cf1a1bd925a1438602db676da232d31727bd94bbc4c",
+      "bytes": 50478
+    },
+    {
+      "path": "x5_http_console/normalize_existing_maps.py",
+      "sha256": "996b6904a9c68c837a7e969934d3ff31f3974c0dd5ae6520c919348b42c5bc41",
+      "bytes": 3264
+    },
+    {
+      "path": "x5_http_console/object_prompts.py",
+      "sha256": "a9c01be0690e1d1cb7c2abd196a62c9bc9a51f2257c751f0638a781a4b89ef6f",
+      "bytes": 4271
+    },
+    {
+      "path": "x5_http_console/object_search.py",
+      "sha256": "306482c227a7af01b23bf413b0d6cdbbcad0b2e594249bf76205701c8a899864",
+      "bytes": 14722
+    },
+    {
+      "path": "x5_http_console/run.sh",
+      "sha256": "4414e76850c93ec777f9c77a84d153b70ad9510e9ba04458d24afa38920600ee",
+      "bytes": 415
+    },
+    {
+      "path": "x5_http_console/server.py",
+      "sha256": "f7b2b1e9c7319908ae771a678062c000a80314a41e999770dcc0d6b838ef5028",
+      "bytes": 54204
+    },
+    {
+      "path": "x5_http_console/speech.py",
+      "sha256": "e48ae06c21deea9ec149528b219eebd0719c78bd3f024df956cec2b176efb769",
+      "bytes": 3441
+    },
+    {
+      "path": "x5_http_console/stack.launch.py",
+      "sha256": "4581b0c8d3736b4d7b14f9afdda1c215d1c9714b0307651ca40e7990d8f776fa",
+      "bytes": 2751
+    },
+    {
+      "path": "x5_http_console/test_console.py",
+      "sha256": "ebd062f2022b69a27b0d609e15a2a90dec6bd8936fa56bd098def058c7c2e883",
+      "bytes": 27351
+    },
+    {
+      "path": "x5_http_console/test_exploration.py",
+      "sha256": "abf5255ecf93fad4f0500a9f5ed23ad21da4791c8b78bf65f9cbaf7f2a38776e",
+      "bytes": 7417
+    },
+    {
+      "path": "x5_http_console/test_greeting.py",
+      "sha256": "a47456c6fe15a4ae2e25e6a20e5c24c4d591e93e3af9871418b8b59b34b3cfcb",
+      "bytes": 3145
+    },
+    {
+      "path": "x5_http_console/test_object_search.py",
+      "sha256": "d7355fb4fea6408ea62d9433ebb8548ed3ac2320b7f1b752223a7c5819752be0",
+      "bytes": 8141
+    },
+    {
+      "path": "x5_http_console/test_vision_worker.py",
+      "sha256": "ccf75057009940ad1dad5fcc0e2549124c3337f55306c25b2ef271ada0448486",
+      "bytes": 1400
+    },
+    {
+      "path": "x5_http_console/velocity_guard.py",
+      "sha256": "3df23bfd1d4913e5172a81828c74f2bd831210517e0add92074f099db1a27e83",
+      "bytes": 942
+    },
+    {
+      "path": "x5_http_console/vision_requirements.txt",
+      "sha256": "b3266dfd1160dacbcbfec0786a164276ef8d72646a337c01f234431fdadb0394",
+      "bytes": 53
+    },
+    {
+      "path": "x5_http_console/vision_worker.py",
+      "sha256": "23044ce6ae7f3943ab19d6c8d17c2c801f8f9847a54fddb7d4148961e73d6ce3",
+      "bytes": 11370
+    },
+    {
+      "path": "x5_http_console/voice_greeting.py",
+      "sha256": "d81b8338d47d008528bc0aa1708eacda5613b57ba6d2a7b2b278ba194f70f89a",
+      "bytes": 7953
+    },
+    {
+      "path": "x5_http_console/x5-http-console.service",
+      "sha256": "4dd4339ccd54aee8211ef23aab3145feef13e005f9130fbbfa12d34dad709df3",
+      "bytes": 330
+    },
+    {
+      "path": "x5_http_console/x5-vision.service",
+      "sha256": "29e2af3d8fa09d044c7fcb8bfbf7defeed53c47112825ae0ca7288410951a3aa",
+      "bytes": 485
+    },
+    {
+      "path": "x5_http_console/x5-voice-greeting.service",
+      "sha256": "1fed8434ef747e609d71e7a2a129d3712bf25e9bc40f9d4dee363f817c0759c1",
+      "bytes": 489
+    }
+  ],
+  "onboard_dependency": {
+    "source": "/home/wheeltec/robocup_ws/src/robocup_bringup",
+    "captured_date": "2026-10-29",
+    "archive_sha256": "b556313ea2280464de52371d820a5935f66f73f1c8be8ab81b2672c017cb91a9",
+    "files": [
+      {
+        "path": "ros2_ws/src/robocup_bringup/config/cartographer.lua",
+        "sha256": "709d3b770b3207e39ca66d60b7d47275d57d381a2303220d5d298cd5ea1de2a2",
+        "bytes": 2043
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/config/nav2_params.yaml",
+        "sha256": "13e3d79f31a9b3d2e2ef40bbfcb50bd128b93ef9819699a6e8024ebc6e872ac0",
+        "bytes": 7714
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/config/navigation.rviz",
+        "sha256": "9074ecbf7bc6229d0416026e84c5f303552d8bfded975fec98e978ccad7a9778",
+        "bytes": 4656
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/config/sensor_mounts.yaml",
+        "sha256": "cf01feba51106b822f8cd2f51edb59beb62a162d13e33bade3890ebb41ccd2bc",
+        "bytes": 583
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/launch/cartographer.launch.py",
+        "sha256": "827603d8aa3bcc27a580d37b2b04ef5e3eded42d32ef3635920261dee086d877",
+        "bytes": 3651
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/launch/navigation.launch.py",
+        "sha256": "b81c0dc9585fa41dc34eddacb9ce7159efd2cf7d4ce25385d4a8081689626ae7",
+        "bytes": 5746
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/launch/robot_bringup.launch.py",
+        "sha256": "2d0a5715b4dea584b032920c8a46b76ab2416eaa49bd0c4aeb08f156cff25339",
+        "bytes": 2374
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/package.xml",
+        "sha256": "6b375c57015733b2c64e56a9462557589d55ea6e0cbe29cf6e733cec09b8c3e3",
+        "bytes": 940
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/README.md",
+        "sha256": "47e0509510b3aff9a568f55ed64c6943d0f643d0d8de1522e69f67b56cdd5c6a",
+        "bytes": 7325
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/resource/robocup_bringup",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "bytes": 1
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/robocup_bringup/__init__.py",
+        "sha256": "11cc9a02f5eb1601c52e1f9a3345070d1237efa7dad6916c3fdbc1430ef08870",
+        "bytes": 53
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/robocup_bringup/navigation_stop.py",
+        "sha256": "c3d3ee9c1d08b61c386702221c3dc10a70b445dcf8892366777471e2f19d9a8c",
+        "bytes": 2295
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/robocup_bringup/odom_tf_broadcaster.py",
+        "sha256": "184966df7b7514e9f846ecfaff336f65c606eb4fa123985b6edb29feadd2006b",
+        "bytes": 3548
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/robocup_bringup/sensor_tf_broadcaster.py",
+        "sha256": "9753cee1a4a5b6822bbcbdd609034b597f55197d1b0d11970a6980cddb4250d3",
+        "bytes": 3425
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/setup.cfg",
+        "sha256": "3388f91e65ee272554f97dcafcf32535cd91ec6920f3452c1ab1877539878430",
+        "bytes": 99
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/setup.py",
+        "sha256": "68f4939f9916e4f8970fa93e40e1583c3d2f1fe0fc9e70743e5ddd36f739c67d",
+        "bytes": 1016
+      },
+      {
+        "path": "ros2_ws/src/robocup_bringup/test/test_odom_tf_broadcaster.py",
+        "sha256": "0481ce5e614bf4a74162218e2fab23406f3e35f25e4c4f896c66893361a14687",
+        "bytes": 2619
+      }
+    ]
+  }
+}
